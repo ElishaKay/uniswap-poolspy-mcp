@@ -12,6 +12,10 @@ An MCP server that tracks newly created liquidity pools on Uniswap across nine b
 - Customizable time range and result limits for querying new pools.
 - Supports sorting by timestamp, transaction count, volume, or TVL.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-uniswap-poolspy-mcp).
+
 ## Prerequisites
 
 - Python 3.10 or higher
